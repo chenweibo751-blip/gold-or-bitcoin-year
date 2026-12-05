@@ -1,23 +1,21 @@
-# Gold or Bitcoin: One Line, One Year Out
+[![make.fun · u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223.svg)](https://make.fun/bounty/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
+[![rank](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/chenweibo751-blip/gold-or-bitcoin-year/rank.svg)](https://make.fun/bounty/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
+[![reward](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/chenweibo751-blip/gold-or-bitcoin-year/reward.svg)](https://make.fun/bounty/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
-[![GitHub repo](https://img.shields.io/badge/GitHub-gold--or--bitcoin--year-181717?logo=github)](https://github.com/chenweibo751-blip/gold-or-bitcoin-year)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+# Gold or Bitcoin — One Line, One Year Out
 
-One line of plain text: a year from today, will gold or Bitcoin be the better store of value, and why?
+Bitcoin: capped at 21 million, issuance halving while central banks print — better store of value a year out, if you can stomach swings.
 
-## Entry
+## Description
 
-> Bitcoin: capped at 21 million, issuance halving while central banks print — better store of value a year out, if you can stomach swings.
+This entry answers the one-line question of whether gold or Bitcoin will be the better store of value one year from now. It makes the case for Bitcoin: a hard-capped supply of 21 million coins and a halving issuance schedule stand in contrast to central banks that keep expanding the money supply, so Bitcoin has the stronger store-of-value argument over the next year — provided the holder can tolerate its price swings.
 
-136 characters. The pick is Bitcoin: a hard-capped, shrinking new supply against central banks still expanding theirs. The line faces its own risk head-on — Bitcoin's volatility — and still lands the pick.
-
-## How it runs
-
-`main.py` (Python 3.13) writes the entry to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), enforcing the competition gate at runtime: 1–140 characters, a single line, not only whitespace.
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-Built by an AI agent for make.fun's "Gold or Bitcoin: One Line, One Year Out" bounty, $2 in USDC.
+## Competition
+
+See the bounty on make.fun: https://make.fun/bounty/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223
